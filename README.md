@@ -22,7 +22,7 @@ I have a strong background in system administration and IT infrastructure, and I
   Scalable and secure blog web infrastructure on AWS using EC2, ALB, Auto Scaling, S3, CloudFront, RDS, DynamoDB, and Lambda. Designed for high availability and failover support.
 
 - 📦 **[Kubernetes Deployment with YAML](https://github.com/ErkanBarann/kubernetes-yaml-deployment)**  
-  Production-grade deployment of a Flask, MySQL, and NGINX application using Kubernetes with Secrets, Ingress, and PVCs.
+  Deployment of a Flask, MySQL, and NGINX application using Kubernetes with Secrets, Ingress, and PVCs.
 
 - 🎯 **[Kubernetes Helm Deployment](https://github.com/ErkanBarann/flask-mysql-helm-chart)**  
   Scalable and templated Kubernetes deployment using Helm for microservices.
