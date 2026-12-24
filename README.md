@@ -21,20 +21,11 @@ I have a strong background in system administration and IT infrastructure, and I
 - ☁️ **[AWS Blog Architecture Project](https://github.com/ErkanBarann/aws-blog-architecture)**  
   Scalable and secure blog web infrastructure on AWS using EC2, ALB, Auto Scaling, S3, CloudFront, RDS, DynamoDB, and Lambda. Designed for high availability and failover support.
 
-- 📦 **[Kubernetes Deployment with YAML](https://github.com/ErkanBarann/kubernetes-yaml-deployment)**  
-  Deployment of a Flask, MySQL, and NGINX application using Kubernetes with Secrets, Ingress, and PVCs.
-
 - 🎯 **[Kubernetes Helm Deployment](https://github.com/ErkanBarann/flask-mysql-helm-chart)**  
   Scalable and templated Kubernetes deployment using Helm for microservices.
 
-- ⚙️ **[Car Rental System with Terraform](https://github.com/ErkanBarann/car-rental-system-with-terraform)**  
-  Infrastructure as Code with Terraform to provision VPC, EC2, RDS, and IAM resources on AWS.
-
 - 🔧 **[Flask on AWS with Ansible](https://github.com/ErkanBarann/flask-on-aws-with-ansible)**  
   Ansible playbook that deploys a Flask app, MySQL and NGINX as Docker containers on three EC2 instances.
-
-- 📈 **[Monitoring with Prometheus & Grafana](https://github.com/ErkanBarann/prometheus-and-grafana-monitoring)**  
-  Monitoring stack with Prometheus, Grafana and Alertmanager, set up with Ansible.
 
 
 
